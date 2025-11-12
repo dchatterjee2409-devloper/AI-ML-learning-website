@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn AI/ML - AI/ML Made Easy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>AI/ML Made Easy</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="learn.html" class="active">Learn</a>
+      <a href="tools.html">Tools</a>
+      <a href="quizzes.html">Quizzes</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Learn AI & Machine Learning</h2>
+
+    <section>
+      <h3>🧠 Artificial Intelligence (AI)</h3>
+      <p>AI is the simulation of human intelligence in machines. It includes problem-solving, reasoning, and learning from data.</p>
+      <p><strong>Example:</strong> AI enables chatbots, recommendation systems, and self-driving cars.</p>
+    </section>
+
+    <section>
+      <h3>📊 Machine Learning (ML)</h3>
+      <p>Machine Learning is a subset of AI that allows systems to automatically learn and improve from experience without explicit programming.</p>
+      <pre><code>
+from sklearn.linear_model import LinearRegression
+X = [[1], [2], [3]]
+y = [2, 4, 6]
+
+model = LinearRegression()
+model.fit(X, y)
+print(model.predict([[4]]))
+      </code></pre>
+    </section>
+
+    <section>
+      <h3>🤖 Deep Learning</h3>
+      <p>Deep Learning uses neural networks with many layers to analyze complex patterns in large datasets.</p>
+      <pre><code>
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Dense
+
+model = Sequential([
+    Dense(10, activation='relu'),
+    Dense(1)
+])
+model.compile(optimizer='adam', loss='mse')
+model.summary()
+      </code></pre>
+    </section>
+
+    <section>
+      <h3>🧩 Real-World Applications</h3>
+      <ul>
+        <li>Healthcare: Predict diseases using patient data</li>
+        <li>Finance: Fraud detection and credit scoring</li>
+        <li>Transportation: Autonomous vehicles</li>
+        <li>Retail: Personalized recommendations</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© 2025 AI/ML Made Easy</footer>
+</body>
+</html>

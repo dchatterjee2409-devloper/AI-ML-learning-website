@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tools - AI/ML Made Easy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>AI/ML Made Easy</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="learn.html">Learn</a>
+      <a href="tools.html" class="active">Tools</a>
+      <a href="quizzes.html">Quizzes</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Popular AI & ML Tools with Examples</h2>
+
+    <!-- TensorFlow -->
+    <section class="tool">
+      <h3>1️⃣ TensorFlow</h3>
+      <p><strong>Definition:</strong> TensorFlow is an open-source deep learning framework developed by Google.</p>
+      <p><strong>Concept:</strong> It helps build and train neural networks efficiently using computational graphs.</p>
+      <p><strong>Example:</strong></p>
+      <pre><code>
+import tensorflow as tf
+
+# Create a simple constant
+hello = tf.constant("Hello TensorFlow!")
+tf.print(hello)
+      </code></pre>
+    </section>
+
+    <!-- PyTorch -->
+    <section class="tool">
+      <h3>2️⃣ PyTorch</h3>
+      <p><strong>Definition:</strong> PyTorch is an open-source machine learning library developed by Facebook.</p>
+      <p><strong>Concept:</strong> It is popular for research and experimentation because it supports dynamic computation graphs.</p>
+      <p><strong>Example:</strong></p>
+      <pre><code>
+import torch
+x = torch.tensor([2.0], requires_grad=True)
+y = x ** 2
+y.backward()
+print(x.grad)  # Output: 4.0
+      </code></pre>
+    </section>
+
+    <!-- Scikit-learn -->
+    <section class="tool">
+      <h3>3️⃣ Scikit-learn</h3>
+      <p><strong>Definition:</strong> Scikit-learn is a Python library for simple and efficient data analysis and machine learning.</p>
+      <p><strong>Concept:</strong> It provides built-in algorithms for regression, classification, and clustering.</p>
+      <p><strong>Example:</strong></p>
+      <pre><code>
+from sklearn.linear_model import LinearRegression
+import numpy as np
+
+# Sample data
+X = np.array([[1], [2], [3]])
+y = np.array([2, 4, 6])
+
+# Train model
+model = LinearRegression()
+model.fit(X, y)
+print(model.predict([[4]]))  # Output: [8.]
+      </code></pre>
+    </section>
+
+    <!-- Keras -->
+    <section class="tool">
+      <h3>4️⃣ Keras</h3>
+      <p><strong>Definition:</strong> Keras is a high-level neural network API built on top of TensorFlow.</p>
+      <p><strong>Concept:</strong> It makes deep learning model creation fast and user-friendly.</p>
+      <p><strong>Example:</strong></p>
+      <pre><code>
+from tensorflow import keras
+from tensorflow.keras import layers
+
+model = keras.Sequential([
+    layers.Dense(10, activation='relu'),
+    layers.Dense(1)
+])
+model.compile(optimizer='adam', loss='mse')
+print(model.summary())
+      </code></pre>
+    </section>
+
+    <!-- Google Colab -->
+    <section class="tool">
+      <h3>5️⃣ Google Colab</h3>
+      <p><strong>Definition:</strong> Google Colab is a free cloud service that allows users to write and execute Python code in a browser.</p>
+      <p><strong>Concept:</strong> It provides GPU and TPU access for training deep learning models without local setup.</p>
+      <p><strong>Example:</strong></p>
+      <pre><code>
+# Example: Running TensorFlow in Google Colab
+import tensorflow as tf
+print(tf.__version__)
+
+# You can train models directly in the browser!
+      </code></pre>
+    </section>
+
+  </main>
+
+  <footer>© 2025 AI/ML Made Easy</footer>
+</body>
+</html>

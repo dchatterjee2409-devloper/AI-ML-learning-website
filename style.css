@@ -1,0 +1,180 @@
+/* =============================
+   AI/ML Made Easy - Style.css
+   Light Mode Theme
+============================= */
+
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f7f8fc;
+  color: #333;
+  line-height: 1.6;
+  padding: 0;
+  margin: 0;
+}
+
+/* Header */
+header {
+  background-color: #0066ff;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* Navigation bar */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  background: white;
+  color: #0066ff;
+}
+
+/* Main section */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Section Titles */
+h2 {
+  color: #0066ff;
+  font-size: 26px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #0066ff;
+  padding-bottom: 8px;
+}
+
+/* Subheadings */
+h3 {
+  color: #333;
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+/* Paragraphs */
+p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+/* Code blocks */
+pre {
+  background: #f4f4f4;
+  border-radius: 8px;
+  padding: 12px;
+  overflow-x: auto;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+code {
+  font-family: "Courier New", monospace;
+}
+
+/* Buttons (for quizzes, examples, etc.) */
+button {
+  background-color: #0066ff;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #004ecc;
+}
+
+/* Quiz question box */
+.quiz-box {
+  background: #eef3ff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* Tool section design */
+.tool {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.tool h3 {
+  color: #0066ff;
+}
+
+.tool pre {
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #0066ff;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  main {
+    width: 90%;
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+}

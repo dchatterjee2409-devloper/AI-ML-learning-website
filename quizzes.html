@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quizzes - AI/ML Made Easy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>AI/ML Made Easy</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="learn.html">Learn</a>
+      <a href="tools.html">Tools</a>
+      <a href="quizzes.html" class="active">Quizzes</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Test Your Knowledge</h2>
+
+    <div class="quiz-box">
+      <h3>Quiz: Basics of AI/ML</h3>
+
+      <p><strong>1.</strong> What is the main goal of AI?</p>
+      <button onclick="check(1, 'a')">a) To simulate human intelligence</button>
+      <button onclick="check(1, 'b')">b) To play games</button>
+      <button onclick="check(1, 'c')">c) To surf the internet</button>
+
+      <p><strong>2.</strong> Which library is used for machine learning in Python?</p>
+      <button onclick="check(2, 'a')">a) NumPy</button>
+      <button onclick="check(2, 'b')">b) scikit-learn</button>
+      <button onclick="check(2, 'c')">c) Matplotlib</button>
+
+      <p><strong>3.</strong> What is a neural network used for?</p>
+      <button onclick="check(3, 'a')">a) Simple addition</button>
+      <button onclick="check(3, 'b')">b) Recognizing patterns</button>
+      <button onclick="check(3, 'c')">c) Opening files</button>
+
+      <p id="result"></p>
+    </div>
+  </main>
+
+  <footer>© 2025 AI/ML Made Easy</footer>
+
+  <script>
+    const answers = {
+      1: 'a',
+      2: 'b',
+      3: 'b'
+    };
+
+    function check(q, ans) {
+      const result = document.getElementById('result');
+      if (ans === answers[q]) {
+        result.innerHTML = "✅ Correct!";
+        result.style.color = "green";
+      } else {
+        result.innerHTML = "❌ Incorrect. Try again!";
+        result.style.color = "red";
+      }
+    }
+  </script>
+</body>
+</html>
